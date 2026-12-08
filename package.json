@@ -35,7 +35,7 @@
   "license": "MIT",
   "scripts": {
     "prepublish": "npx -q tsc",
-    "build": "node init && npx -q tsc",
+    "build": "npx -q tsc",
     "test": "npx -q tsx ./tests/inison.test.ts",
     "benchmark": "./benchmark/run.js"
   },
